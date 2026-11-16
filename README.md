@@ -13,6 +13,7 @@ The resources are written for attendees, with enough context for newcomers. You 
 | 03 | [Linux, VMs and Containers](03-linux-vms-and-containers/README.md) | Terminal basics, Linux environments, containers, local Kubernetes clusters, Ansible, and Proxmox labs |
 | 04 | [STREAM Benchmark on the CAC](04-stream-benchmark-on-cac/README.md) | Configure SSH, submit a job script with Vim, then run the STREAM benchmark and read it with the roofline model |
 | 05 | [Profiling and Optimization](05-profiling-and-optimization/README.md) | Time a C program, compare compiler flags, find its hot spot with perf, and fix a cache problem |
+| 07 | [Parallelism Fundamentals](07-parallelism-fundamentals/README.md) | Break and fix scaling limits, thread races, cache slowdowns, and vectorization on your own computer, ahead of OpenMP, MPI, and CUDA |
 
 ## Available guides
 
@@ -21,6 +22,8 @@ The resources are written for attendees, with enough context for newcomers. You 
 | [Using the Linux CLI](guides/using-the-linux-cli.md) | Basic commands, pipes, grep, and Linux cheat sheets |
 | [Create an SSH key](guides/ssh-keys.md) | Create an SSH key pair and register the public key with services |
 | [Git on Windows](guides/git-on-windows.md) | Install Git and open Git Bash in Windows Terminal |
+| [Developing locally](guides/developing-locally.md) | Install a C compiler on your own computer, then build and run a program, including one that uses OpenMP |
+| [Compiling and timing C programs](guides/compiling-and-timing-c.md) | Lookup tables for compiler flags, timing commands, and hardware facts |
 
 ## Getting started
 
