@@ -1,5 +1,5 @@
 > [!WARNING]
->This is just a club learning guide. You’re responsible for how you spend your time, so use your judgment and don’t let this stuff get in the way of your courses. 
+>This is just a club learning guide. You’re responsible for how you spend your time, so use your judgment and don’t let this stuff get in the way of your courses.
 
 I’m not a QHPC exec, and I don’t represent Queen’s University.
 
